@@ -1,5 +1,5 @@
 # 💫 About Me:
-💼 I'm currently working on Business Intelligence developer<br>🔍I'm looking to collaborate on People Identification Project<br>✨I'm looking for help with API<br>👨‍🎓I'm currently learning Internet & ESOFT
+💼 I'm currently working As AI & Digital Innovation Specialist<br>🔍I'm looking to collaborate on People Identification Project<br>✨I'm looking for help with API<br>👨‍🎓I'm currently learning Internet & Graduated With upper secound class Houners in Software Engineering At London Metropolitan University  
 
 
 ## 🌐 Socials:
